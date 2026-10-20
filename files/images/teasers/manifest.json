@@ -1,0 +1,177 @@
+{
+  "auto-facade": {
+    "source": "assets/images/projects/auto-facade.png",
+    "kind": "image",
+    "hash": "da8d95c5e9074e5143d4500ed41501b66b19924336257e33f992953692bfbad6"
+  },
+  "famos": {
+    "source": "assets/images/projects/famos.png",
+    "kind": "image",
+    "hash": "397a6a348e68a5c1f571b40e8072196bce6da84109a8c6b3deb6bba1f9a1025a"
+  },
+  "world_from_motion": {
+    "source": "assets/images/projects/world_from_motion.png",
+    "kind": "image",
+    "hash": "737f4ae3223e031f7e358fa8ab77930185b0ff4354fcb32ae4bd7ee511531842"
+  },
+  "copevlm": {
+    "source": "assets/images/projects/copevlm.png",
+    "kind": "image",
+    "hash": "090a3c3fb3326231a11c74aabb27ea6260d761f2e597c9b99897fe190303d998"
+  },
+  "streetnvs": {
+    "source": "assets/images/projects/streetnvs.png",
+    "kind": "image",
+    "hash": "e47cfced9cbea87fc938984550c0d88cde205efed1f7c67c9016a3815b4ce3e3"
+  },
+  "graphwriter": {
+    "source": "assets/images/projects/graphwriter.png",
+    "kind": "image",
+    "hash": "67e955727d519272bd87a1d49b661e1fa2c861de0f1818d0102187d68258ec16"
+  },
+  "seismicVLM": {
+    "source": "assets/images/projects/seismicVLM.png",
+    "kind": "image",
+    "hash": "ff6691f0a8a08c63de04f196d1e6f7e881f21e1d73035272e661870eb95d4cb3"
+  },
+  "ecd": {
+    "source": "assets/images/projects/ecd.gif",
+    "kind": "video",
+    "hash": "69f6a43d8a70810b637940486ada36605b92633caeb20d4faeb456abe7ef8e9b"
+  },
+  "rap": {
+    "source": "assets/images/projects/rap.png",
+    "kind": "image",
+    "hash": "4cc4b2fa4b8723e40fed242ca0238ae0c71ad10c31032028e43842ea1985a642"
+  },
+  "rescene4d": {
+    "source": "assets/images/projects/rescene4d.png",
+    "kind": "image",
+    "hash": "f74e86d553b35a22c03a4ee908a2e6b8f3bf579594bc430eb39145d4a372e7aa"
+  },
+  "wildpose": {
+    "source": "assets/images/projects/wildpose.jpg",
+    "kind": "image",
+    "hash": "47786d567a95ae4a2a183033ceb15b3cd814159682e75a7004c4adc9fa394a0b"
+  },
+  "gaussfusion": {
+    "source": "assets/images/projects/gaussfusion.mp4",
+    "kind": "video",
+    "hash": "5f077f78fe3d63b73bba239072fd80d62c33909368cf59afb2ccb4b654bb6f65"
+  },
+  "urbanAI": {
+    "source": "assets/images/projects/urbanAI.png",
+    "kind": "image",
+    "hash": "3b62357021c86d0028228d879d9446fa3f9f5b334e17c76d81b9038d896829b7"
+  },
+  "deepsketch": {
+    "source": "assets/images/projects/deepsketch.png",
+    "kind": "image",
+    "hash": "6ef613e28018e874cea909424b41ad5a162bc456ef107e7be4f9262c0774ab5c"
+  },
+  "3DLLM": {
+    "source": "assets/images/projects/3DLLM.png",
+    "kind": "image",
+    "hash": "1ecd617778827facbf912c572460f73895f2bd773caf3874f843447106d024d3"
+  },
+  "sgalignerplusplus": {
+    "source": "assets/images/projects/sgalignerplusplus.gif",
+    "kind": "video",
+    "hash": "1cb864e6cccaf65f4e8e6f7fc425bb92c676ab021fb053d0ea6e5a81c41eb589"
+  },
+  "guideflow3d": {
+    "source": "assets/images/projects/guideflow3d.mp4",
+    "kind": "video",
+    "hash": "98c40a93b0df9dce9d8788a69d87a3b594c9cefb04f97532104c4beffeb4c14b"
+  },
+  "rpf": {
+    "source": "assets/images/projects/rpf.png",
+    "kind": "image",
+    "hash": "de47308dbfd4a112e6340f1744602d66d74d1ffe8d4431756bcc5b4ffa53e152"
+  },
+  "respace": {
+    "source": "assets/images/projects/respace.mp4",
+    "kind": "video",
+    "hash": "ee6264954aa6a32c5458b3a8a91c1b131431554adc5454095d1d9ddf9e3c8b03"
+  },
+  "facadePV": {
+    "source": "assets/images/projects/facadePV.png",
+    "kind": "image",
+    "hash": "dca12f018ddd5aac62a00ad41a2ecf8d1d49ef01c58a12889de8ed43fafbe51a"
+  },
+  "housetour": {
+    "source": "assets/images/projects/housetour.png",
+    "kind": "image",
+    "hash": "b278cce5da27972d1aea310ee0aa3838eb34cbdf281dbb93aaf316d3283738ab"
+  },
+  "restyle3D": {
+    "source": "assets/images/projects/restyle3D.mp4",
+    "kind": "video",
+    "hash": "4e17c485d9fff758da8a36f7e146895059ef20312b05f53e0bd5851369b41013"
+  },
+  "wildgs-slam": {
+    "source": "assets/images/projects/wildgs-slam.jpg",
+    "kind": "image",
+    "hash": "d19c68396d2df870198bd0b0dd8ca13917ed8e3ea83434a91f30421d3b8b7d80"
+  },
+  "crossover": {
+    "source": "assets/images/projects/crossover.gif",
+    "kind": "video",
+    "hash": "fed261e5d23de351755b294a9d0271d885c3c048cdb563181b40e3ab40682c6c"
+  },
+  "loopsplat": {
+    "source": "assets/images/projects/loopsplat.mp4",
+    "kind": "video",
+    "hash": "221bd76d4c16d175bd9185ee320dc3974abd72893dbeb21c57be24937899a404"
+  },
+  "multihexplanes": {
+    "source": "assets/images/projects/multihexplanes.png",
+    "kind": "image",
+    "hash": "35d81d4aafa6d9c862a8558a1df5ceba41d396b62f8087b08a1c6f30d13710c1"
+  },
+  "map-adapt": {
+    "source": "assets/images/projects/map-adapt.jpg",
+    "kind": "image",
+    "hash": "c9122ad11d7bec2fd239075c4d140fedeff7eab092b954df789ef378eda6865c"
+  },
+  "whereamI": {
+    "source": "assets/images/projects/whereamI.png",
+    "kind": "image",
+    "hash": "c0b90541e67900fba1b67edee18964f35478dcef7ee303f23e0993a91c848d7c"
+  },
+  "idesign": {
+    "source": "assets/images/projects/idesign.png",
+    "kind": "image",
+    "hash": "5281f23d8fef27ab13790dc791157ff541642cc79e08abe131b0b07ab0340717"
+  },
+  "volumetricmapping": {
+    "source": "assets/images/projects/volumetricmapping.png",
+    "kind": "image",
+    "hash": "b53ab85e7f1b0097524517b5938b53276cec7e5f93ce3fdf3dd8578cca100547"
+  },
+  "nss": {
+    "source": "assets/images/projects/nss.png",
+    "kind": "image",
+    "hash": "803fe44348312e975cff4b9656b831a7c72e293e48bd3c6cc9243c546515a7ad"
+  },
+  "livingscenes": {
+    "source": "assets/images/projects/livingscenes.png",
+    "kind": "image",
+    "hash": "df0d4acd835c7da49d294d3950c3aeff4bfb180ba596024acd85fb34e28f0b9d"
+  },
+  "multiway": {
+    "source": "assets/images/projects/multiway.png",
+    "kind": "image",
+    "hash": "0b6291f5c04cbd81ad0db7004e103f0b5e89a04ec52bed01ef91f1268a413bbb"
+  },
+  "semanticfeatureSLAM": {
+    "source": "assets/images/projects/semanticfeatureSLAM.png",
+    "kind": "image",
+    "hash": "9535488c4d164993d41217a8c94c6d4c048ea2ba60dca539ba80397a33a33522"
+  },
+  "qreg": {
+    "source": "assets/images/projects/qreg.png",
+    "kind": "image",
+    "hash": "ae1aeba728522c580c4716dc136cc483133318b37a92795ec6cc8b6172b6d651"
+  }
+}
